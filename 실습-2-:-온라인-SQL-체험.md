@@ -1,6 +1,8 @@
 # 1.	실습 환경 캡처
 ## a.	사이트 접속 확인
+![접속 확인](https://github.com/kimkhj12/Introduction-To-Computer/blob/main/Images/SQL%20%EC%84%A0%ED%83%9D%ED%99%94%EB%A9%B4%20%ED%8F%AC%ED%95%A8%20%EC%A0%84%EC%B2%B4.png)
 ## b.	MySQL 선택 확인
+![선택창](https://github.com/kimkhj12/Introduction-To-Computer/blob/main/Images/SQL%20%EC%84%A0%ED%83%9D%ED%99%94%EB%A9%B4%EB%A7%8C.png)
 # 2.	SQL 실행 결과 캡처
 ## a.	A-1
 ![A_1](https://github.com/kimkhj12/Introduction-To-Computer/blob/main/Images/A-1%20%EB%AA%85%EB%A0%B9%EC%96%B4%20%EA%B2%B0%EA%B3%BC.png)
