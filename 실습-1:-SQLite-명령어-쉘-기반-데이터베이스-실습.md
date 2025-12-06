@@ -1,6 +1,6 @@
 # 1. 실습 결과 스크린샷
 ## a.	sqlite3.exe 실행 화면  
-[]
+![Images/sqlite3.exe 실행 화면.png](Images/sqlite3.exe 실행 화면.png)
 ## b.	CREATE TABLE 실행 및 .table 확인 화면
 ## c.	INSERT 실행 및 SELECT 조회 결과 화면 (오류 메시지 포함)
 ## d.	.save 및 .open 실행 화면
