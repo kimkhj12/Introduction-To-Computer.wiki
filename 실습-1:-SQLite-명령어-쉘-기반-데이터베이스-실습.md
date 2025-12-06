@@ -1,6 +1,6 @@
 # 1. 실습 결과 스크린샷
 ## a.	sqlite3.exe 실행 화면  
-![sqlite3.exe 실행 화면](Images/sqlite3.exe_실행_화면.png)
+![sqlite3.exe 실행 화면](https://github.com/kimkhj12/Introduction-To-Computer/blob/main/Images/sqlite3.exe_%EC%8B%A4%ED%96%89_%ED%99%94%EB%A9%B4.png)
 ## b.	CREATE TABLE 실행 및 .table 확인 화면
 ## c.	INSERT 실행 및 SELECT 조회 결과 화면 (오류 메시지 포함)
 ## d.	.save 및 .open 실행 화면
